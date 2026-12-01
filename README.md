@@ -1,71 +1,25 @@
-# PSX-Hub
+# PSX-Hub 1.5.0
 
-PSX-Hub is an unofficial Windows desktop companion for PlayStation services. It unifies web-based PlayStation features and local Remote Play streaming inside a single window—the Chiaki-NG session engine is compiled to WebAssembly and renders video directly onto PSX-Hub's stream canvas, eliminating the need for a separate Chiaki desktop window.
+PSX-Hub is a Windows desktop companion for PlayStation services. Remote Play runs inside the PSX-Hub window: the Chiaki-NG session engine is compiled to WebAssembly and the video is rendered directly in PSX-Hub's stream canvas. There is no separate Chiaki desktop window.
 
- Disclaimer & Project Status: PSX-Hub is an independent hobby project built purely for fun. It is currently in a very early stage of development, so please keep in mind that you may run into bugs, incomplete features, or rough edges. This project is not affiliated with, endorsed by, or certified by Sony Interactive Entertainment.
+## Run
 
-# AI Usage
+Extract the release ZIP to a writable folder and launch `PSX-Hub.exe`. On first use, sign in on **My PlayStation**. The Store and Recently Purchased library share the same saved browser session. PSX-Hub attempts to read the Online ID and avatar from PlayStation's signed-in page and caches those display details locally; PlayStation may not expose those fields consistently on every account page.
 
-This project was vibe coded using AI tools. Please expect occasional quirks, rough edges, or unconventional code patterns while the project evolves.
+Open **Remote Play** to add or discover a console, complete its one-time pairing PIN flow, and connect. PSX-Hub draws the video stream in its own canvas and supplies the stream controls. Alt+F4 closes the app and its local stream proxy. Enable Remote Play on the PS4/PS5. The first Windows Firewall prompt may ask about local network access; allow access only on trusted private networks if needed.
 
-# Features
+The bundled client supports LAN and manual IPv4 connectivity. PSN hole-punching is not supported. The protocol and session implementation are based on Chiaki-NG and its AGPL-licensed source.
 
-Unified Web Session: Sign in once on My PlayStation to share the same persistent browser session across the PlayStation Store and Recently Purchased game library.
+## Release contents and source
 
-Local Profile Header: Automatically attempts to read your Online ID and avatar from your signed-in PlayStation page and caches those display details locally (availability may vary depending on PlayStation's account page layout).
+The `app/` folder contains the portable PSX-Hub application and the bundled stream engine. The `source/` folder contains the hub source, the Chiaki-NG WebAssembly source snapshot, build metadata, and third-party notices.
 
-Embedded Remote Play: Add or discover your PS4/PS5, complete the one-time pairing PIN flow, and stream directly inside PSX-Hub's own canvas with integrated stream controls.
+To rebuild the hub, install Node.js LTS and run `npm install`, then run `npm run dist`. The Chiaki-NG engine source snapshot is included in `source/chiaki-ng-wasm-source.zip`; its prebuilt WebAssembly files are included in `source/remote-play-runtime/`.
 
-LAN & Direct IPv4 Support: Built on the Chiaki-NG protocol for low-latency local network and manual IPv4 streaming (PSN hole-punching is not supported).
+## Data and privacy
 
-# Getting Started
+The PlayStation web session, cached profile display details, Remote Play console registrations, and settings are stored locally in the current Windows user's application data. PSX-Hub does not request or save PlayStation passwords.
 
-Extract & Launch: Extract the release ZIP to a writable folder on your PC and run PSX-Hub.exe.
+## License
 
-Sign In: On first launch, open My PlayStation and sign in to your account so your session carries over to the Store and Library tabs.
-
-Prepare Your Console: Make sure Remote Play is enabled in your PS4 or PS5 system settings.
-
-Connect: Open the Remote Play tab in PSX-Hub to discover or add your console, complete the one-time PIN pairing flow, and start streaming.
-
-Firewall Prompt: On first launch, Windows Firewall may ask for local network access—allow access only on trusted private networks.
-
-Exiting: Pressing Alt + F4 cleanly closes PSX-Hub along with its local stream proxy.
-
-Release Contents & Building From Source
-
-app/ — Contains the portable PSX-Hub application and the bundled stream runtime.
-
-source/ — Contains the hub application source code, the Chiaki-NG WebAssembly source snapshot (source/chiaki-ng-wasm-source.zip), prebuilt WebAssembly runtime files (source/remote-play-runtime/), build metadata, and third-party notices.
-
-# Rebuild Instructions
-
-Install Node.js LTS.
-
-Open a terminal in the project root and install dependencies:
-
-npm install
-
-
-Build the Windows distribution package:
-
-npm run dist
-
-
-# Data & Privacy
-
-All PlayStation browser session cookies, cached profile display details (Online ID and avatar), Remote Play console registrations, and app settings are stored locally inside the current Windows user's application data directory. PSX-Hub never requests, intercepts, or saves PlayStation passwords.
-
-# License & Third-Party Notices
-
-PSX-Hub is licensed under AGPL-3.0-only.
-
-The Remote Play engine is based on the separately licensed ([Chiaki-NG-Web](https://github.com/CSystem77/Chiaki-NG-Web#modifications-vs-stock-chiaki-ng)) project and its AGPL-licensed source.
-
-Refer to THIRD-PARTY-NOTICES.md, the licenses/ directory, and source/chiaki-ng-wasm-source.zip for full license texts and source archives.
-
-## Credits
-
-* **~thestr4ng3r** — Original [Chiaki](https://github.com/thestr4ng3r/chiaki)
-* **streetpea** — [chiaki-ng](https://github.com/streetpea/chiaki-ng)
-* **CSystem** — [Chiaki-NG Web Edition](https://chiaki.csphere.fr)
+PSX-Hub is licensed under AGPL-3.0-only. The Remote Play engine is based on the separately licensed Chiaki-NG project; see `THIRD-PARTY-NOTICES.md`, `licenses/`, and `source/chiaki-ng-wasm-source.zip`. Neither project is endorsed or certified by Sony Interactive Entertainment.
