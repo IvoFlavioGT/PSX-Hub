@@ -4,6 +4,10 @@ PSX-Hub is an unofficial Windows desktop companion for PlayStation services. It 
 
 # Disclaimer & Project Status: PSX-Hub is an independent hobby project built purely for fun. It is currently in a very early stage of development, so please keep in mind that you may run into bugs, incomplete features, or rough edges. This project is not affiliated with, endorsed by, or certified by Sony Interactive Entertainment.
 
+# AI Usage
+
+This project was vibe coded using AI tools. Please expect occasional quirks, rough edges, or unconventional code patterns while the project evolves.
+
 # Features
 
 Unified Web Session: Sign in once on My PlayStation to share the same persistent browser session across the PlayStation Store and Recently Purchased game library.
