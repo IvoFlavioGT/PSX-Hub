@@ -1,5 +1,5 @@
 
-# PSX-AllInOne# PSX-Hub 1.5.0
+ PSX-Hub 1.5.0
 
 PSX-Hub is a Windows desktop companion for PlayStation services. Remote Play runs inside the PSX-Hub window: the Chiaki-NG session engine is compiled to WebAssembly and the video is rendered directly in PSX-Hub's stream canvas. There is no separate Chiaki desktop window.
 
