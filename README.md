@@ -60,6 +60,12 @@ All PlayStation browser session cookies, cached profile display details (Online 
 
 PSX-Hub is licensed under AGPL-3.0-only.
 
-The Remote Play engine is based on the separately licensed Chiaki-NG project and its AGPL-licensed source.
+The Remote Play engine is based on the separately licensed [Chiaki]([URL](https://github.com/CSystem77/Chiaki-NG-Web#modifications-vs-stock-chiaki-ng)) project and its AGPL-licensed source.
 
 Refer to THIRD-PARTY-NOTICES.md, the licenses/ directory, and source/chiaki-ng-wasm-source.zip for full license texts and source archives.
+
+## Credits
+
+* **~thestr4ng3r** — Original [Chiaki](https://github.com/thestr4ng3r/chiaki)
+* **streetpea** — [chiaki-ng](https://github.com/streetpea/chiaki-ng)
+* **CSystem** — [Chiaki-NG Web Edition](https://chiaki.csphere.fr)
