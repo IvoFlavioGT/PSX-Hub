@@ -1,0 +1,58 @@
+{
+  "name": "psx-hub",
+  "version": "1.5.0",
+  "description": "A modern Windows PlayStation hub with integrated Remote Play.",
+  "author": "PSX-Hub contributors",
+  "license": "AGPL-3.0-only",
+  "main": "main.js",
+  "scripts": {
+    "postinstall": "node node_modules/electron/install.js",
+    "start": "electron .",
+    "dist": "electron-builder --win dir --config.directories.output=release-build-integrated"
+  },
+  "devDependencies": {
+    "electron": "^45.5.0",
+    "electron-builder": "^26.0.12"
+  },
+  "build": {
+    "appId": "com.psxhub.desktop",
+    "productName": "PSX-Hub",
+    "electronDist": "node_modules/electron/dist",
+    "files": [
+      "main.js",
+      "preload.js",
+      "index.html",
+      "assets/psx-hub-logo.png",
+      "assets/psx-hub.ico",
+      "README.md",
+      "RELEASE-NOTES.md",
+      "LICENSE",
+      "THIRD-PARTY-NOTICES.md",
+      "config.json",
+      "package.json"
+    ],
+    "extraResources": [
+      {
+        "from": "remote/psx-remote-runtime",
+        "to": "remote-play",
+        "filter": [
+          "app.js", "boot.js", "chiaki.js", "chiaki.wasm", "env.mjs", "index.html",
+          "psx-hub-overrides.css", "server.mjs", "share-ocr-worker.js", "share.mjs",
+          "store.mjs", "style.css", "doc/**/*", "i18n/**/*", "icons/**/*"
+        ]
+      },
+      {
+        "from": "assets/psx-hub.ico",
+        "to": "psx-hub.ico"
+      }
+    ],
+    "win": {
+      "icon": "assets/psx-hub.ico",
+      "target": "dir"
+    }
+  },
+  "allowScripts": {
+    "electron@45.5.0": true,
+    "electron-winstaller@5.4.0": true
+  }
+}
