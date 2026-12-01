@@ -56,7 +56,7 @@ npm run dist
 
 All PlayStation browser session cookies, cached profile display details (Online ID and avatar), Remote Play console registrations, and app settings are stored locally inside the current Windows user's application data directory. PSX-Hub never requests, intercepts, or saves PlayStation passwords.
 
-License & Third-Party Notices
+# License & Third-Party Notices
 
 PSX-Hub is licensed under AGPL-3.0-only.
 
