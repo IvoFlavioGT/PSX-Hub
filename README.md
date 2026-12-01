@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/35649307/README.md)
 
 # PSX-AllInOne# PSX-Hub 1.5.0
 
