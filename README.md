@@ -4,7 +4,7 @@ PSX-Hub is an unofficial Windows desktop companion for PlayStation services. It 
 
 Disclaimer: PSX-Hub is an independent open-source project and is not affiliated with, endorsed by, or certified by Sony Interactive Entertainment.
 
-Features
+# Features
 
 Unified Web Session: Sign in once on My PlayStation to share the same persistent browser session across the PlayStation Store and Recently Purchased game library.
 
@@ -14,7 +14,7 @@ Embedded Remote Play: Add or discover your PS4/PS5, complete the one-time pairin
 
 LAN & Direct IPv4 Support: Built on the Chiaki-NG protocol for low-latency local network and manual IPv4 streaming (PSN hole-punching is not supported).
 
-Getting Started
+# Getting Started
 
 Extract & Launch: Extract the release ZIP to a writable folder on your PC and run PSX-Hub.exe.
 
@@ -34,7 +34,7 @@ app/ — Contains the portable PSX-Hub application and the bundled stream runtim
 
 source/ — Contains the hub application source code, the Chiaki-NG WebAssembly source snapshot (source/chiaki-ng-wasm-source.zip), prebuilt WebAssembly runtime files (source/remote-play-runtime/), build metadata, and third-party notices.
 
-Rebuild Instructions
+# Rebuild Instructions
 
 Install Node.js LTS.
 
@@ -48,7 +48,7 @@ Build the Windows distribution package:
 npm run dist
 
 
-Data & Privacy
+# Data & Privacy
 
 All PlayStation browser session cookies, cached profile display details (Online ID and avatar), Remote Play console registrations, and app settings are stored locally inside the current Windows user's application data directory. PSX-Hub never requests, intercepts, or saves PlayStation passwords.
 
