@@ -1,26 +1,61 @@
+# PSX-Hub
 
- # PSX-Hub 
+PSX-Hub is an unofficial Windows desktop companion for PlayStation services. It unifies web-based PlayStation features and local Remote Play streaming inside a single window—the Chiaki-NG session engine is compiled to WebAssembly and renders video directly onto PSX-Hub's stream canvas, eliminating the need for a separate Chiaki desktop window.
 
-PSX-Hub is a Windows desktop companion for PlayStation services. Remote Play runs inside the PSX-Hub window: the Chiaki-NG session engine is compiled to WebAssembly and the video is rendered directly in PSX-Hub's stream canvas. There is no separate Chiaki desktop window.
+Disclaimer: PSX-Hub is an independent open-source project and is not affiliated with, endorsed by, or certified by Sony Interactive Entertainment.
 
-## Run
+Features
 
-Extract the release ZIP to a writable folder and launch `PSX-Hub.exe`. On first use, sign in on **My PlayStation**. The Store and Recently Purchased library share the same saved browser session. PSX-Hub attempts to read the Online ID and avatar from PlayStation's signed-in page and caches those display details locally; PlayStation may not expose those fields consistently on every account page.
+Unified Web Session: Sign in once on My PlayStation to share the same persistent browser session across the PlayStation Store and Recently Purchased game library.
 
-Open **Remote Play** to add or discover a console, complete its one-time pairing PIN flow, and connect. PSX-Hub draws the video stream in its own canvas and supplies the stream controls. Alt+F4 closes the app and its local stream proxy. Enable Remote Play on the PS4/PS5. The first Windows Firewall prompt may ask about local network access; allow access only on trusted private networks if needed.
+Local Profile Header: Automatically attempts to read your Online ID and avatar from your signed-in PlayStation page and caches those display details locally (availability may vary depending on PlayStation's account page layout).
 
-The bundled client supports LAN and manual IPv4 connectivity. PSN hole-punching is not supported. The protocol and session implementation are based on Chiaki-NG and its AGPL-licensed source.
+Embedded Remote Play: Add or discover your PS4/PS5, complete the one-time pairing PIN flow, and stream directly inside PSX-Hub's own canvas with integrated stream controls.
 
-## Release contents and source
+LAN & Direct IPv4 Support: Built on the Chiaki-NG protocol for low-latency local network and manual IPv4 streaming (PSN hole-punching is not supported).
 
-The `app/` folder contains the portable PSX-Hub application and the bundled stream engine. The `source/` folder contains the hub source, the Chiaki-NG WebAssembly source snapshot, build metadata, and third-party notices.
+Getting Started
 
-To rebuild the hub, install Node.js LTS and run `npm install`, then run `npm run dist`. The Chiaki-NG engine source snapshot is included in `source/chiaki-ng-wasm-source.zip`; its prebuilt WebAssembly files are included in `source/remote-play-runtime/`.
+Extract & Launch: Extract the release ZIP to a writable folder on your PC and run PSX-Hub.exe.
 
-## Data and privacy
+Sign In: On first launch, open My PlayStation and sign in to your account so your session carries over to the Store and Library tabs.
 
-The PlayStation web session, cached profile display details, Remote Play console registrations, and settings are stored locally in the current Windows user's application data. PSX-Hub does not request or save PlayStation passwords.
+Prepare Your Console: Make sure Remote Play is enabled in your PS4 or PS5 system settings.
 
-## License
+Connect: Open the Remote Play tab in PSX-Hub to discover or add your console, complete the one-time PIN pairing flow, and start streaming.
 
-PSX-Hub is licensed under AGPL-3.0-only. The Remote Play engine is based on the separately licensed Chiaki-NG project; see `THIRD-PARTY-NOTICES.md`, `licenses/`, and `source/chiaki-ng-wasm-source.zip`. Neither project is endorsed or certified by Sony Interactive Entertainment.
+Firewall Prompt: On first launch, Windows Firewall may ask for local network access—allow access only on trusted private networks.
+
+Exiting: Pressing Alt + F4 cleanly closes PSX-Hub along with its local stream proxy.
+
+Release Contents & Building From Source
+
+app/ — Contains the portable PSX-Hub application and the bundled stream runtime.
+
+source/ — Contains the hub application source code, the Chiaki-NG WebAssembly source snapshot (source/chiaki-ng-wasm-source.zip), prebuilt WebAssembly runtime files (source/remote-play-runtime/), build metadata, and third-party notices.
+
+Rebuild Instructions
+
+Install Node.js LTS.
+
+Open a terminal in the project root and install dependencies:
+
+npm install
+
+
+Build the Windows distribution package:
+
+npm run dist
+
+
+Data & Privacy
+
+All PlayStation browser session cookies, cached profile display details (Online ID and avatar), Remote Play console registrations, and app settings are stored locally inside the current Windows user's application data directory. PSX-Hub never requests, intercepts, or saves PlayStation passwords.
+
+License & Third-Party Notices
+
+PSX-Hub is licensed under AGPL-3.0-only.
+
+The Remote Play engine is based on the separately licensed Chiaki-NG project and its AGPL-licensed source.
+
+Refer to THIRD-PARTY-NOTICES.md, the licenses/ directory, and source/chiaki-ng-wasm-source.zip for full license texts and source archives.
