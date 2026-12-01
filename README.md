@@ -2,7 +2,7 @@
 
 PSX-Hub is an unofficial Windows desktop companion for PlayStation services. It unifies web-based PlayStation features and local Remote Play streaming inside a single window—the Chiaki-NG session engine is compiled to WebAssembly and renders video directly onto PSX-Hub's stream canvas, eliminating the need for a separate Chiaki desktop window.
 
-# Disclaimer & Project Status: PSX-Hub is an independent hobby project built purely for fun. It is currently in a very early stage of development, so please keep in mind that you may run into bugs, incomplete features, or rough edges. This project is not affiliated with, endorsed by, or certified by Sony Interactive Entertainment.
+ Disclaimer & Project Status: PSX-Hub is an independent hobby project built purely for fun. It is currently in a very early stage of development, so please keep in mind that you may run into bugs, incomplete features, or rough edges. This project is not affiliated with, endorsed by, or certified by Sony Interactive Entertainment.
 
 # AI Usage
 
